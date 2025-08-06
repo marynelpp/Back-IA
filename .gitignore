@@ -1,0 +1,45 @@
+# Archivos de configuración de Visual Studio
+.vs/
+.vs2019/
+.vscode/
+
+# Archivos de configuración de JetBrains Rider
+.idea/
+
+# Archivos generados por el build
+bin/
+obj/
+out/
+
+# Archivos generados por el compilador
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.app
+
+# Archivos de logs y caché
+*.log
+*.tlog
+*.pdb
+*.cache
+
+# Archivos del sistema de control de versiones
+*.git*
+*.gitignore
+
+# Archivos de la configuración del entorno
+launchSettings.json
+
+# Archivos de contenedores de Docker (si no son necesarios)
+.docker/
+
+# Archivos del sistema operativo (para evitar la subida de configuraciones específicas del sistema)
+Thumbs.db
+Desktop.ini
+
+# Si usas Azure, puedes agregar otros archivos de configuración relacionados
+**/*.azure
+
+# Añadir claves de API expuestas o secretos, si fuera el caso
+*.env
